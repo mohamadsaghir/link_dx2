@@ -1,0 +1,56 @@
+.contact {
+    padding: 100px 20px;
+    background-color: var(--card-bg);
+    text-align: center;
+}
+
+.contact-content {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.contact h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: var(--text-color);
+}
+
+.contact p {
+    font-size: 1.1rem;
+    margin-bottom: 3rem;
+    color: var(--text-color);
+    opacity: 0.9;
+}
+
+.contact-links {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    font-size: 1.2rem;
+    color: var(--text-color);
+    text-decoration: none;
+    padding: 1rem;
+    border-radius: var(--radius-md);
+    background-color: var(--bg-color);
+    transition: transform var(--transition-fast), background-color var(--transition-fast);
+    border: 1px solid var(--border-color);
+}
+
+.contact-item:hover {
+    transform: translateY(-3px);
+    background-color: rgba(0, 188, 212, 0.1);
+    border-color: var(--primary-color);
+}
+
+.contact-icon {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+}
